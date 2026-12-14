@@ -1,0 +1,7 @@
+{
+  "types": {
+    "concluido": "checkbox",
+    "modulo": "number",
+    "tempo_leitura": "number"
+  }
+}

@@ -1,0 +1,32 @@
+filters:
+  and:
+    - tipo == "modulo"
+    - '!file.inFolder("_templates")'
+views:
+  - type: table
+    name: Módulos por apostila
+    groupBy:
+      property: assunto
+      direction: ASC
+    order:
+      - file.name
+      - parte
+      - tempo_leitura
+      - concluido
+    sort:
+      - property: modulo
+        direction: ASC
+  - type: table
+    name: A estudar
+    filters:
+      and:
+        - concluido != true
+    order:
+      - file.name
+      - assunto
+      - parte
+    sort:
+      - property: assunto
+        direction: ASC
+      - property: modulo
+        direction: ASC

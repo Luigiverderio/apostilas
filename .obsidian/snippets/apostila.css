@@ -1,0 +1,20 @@
+/* > [!aprofundamento]  conteúdo opcional, além do essencial */
+.callout[data-callout="aprofundamento"] {
+  --callout-color: 142, 68, 173;
+  --callout-icon: lucide-telescope;
+}
+/* > [!pense]  exercício mental */
+.callout[data-callout="pense"] {
+  --callout-color: 41, 128, 185;
+  --callout-icon: lucide-brain;
+}
+/* > [!termo]  definição de termo técnico */
+.callout[data-callout="termo"] {
+  --callout-color: 39, 174, 96;
+  --callout-icon: lucide-book-a;
+}
+/* > [!atencao]  erro ou suposição comum */
+.callout[data-callout="atencao"] {
+  --callout-color: 230, 126, 34;
+  --callout-icon: lucide-alert-triangle;
+}

@@ -1,0 +1,6 @@
+# Coisas locais do Obsidian (pesadas ou que mudam toda hora)
+.obsidian/workspace*.json
+.obsidian/plugins/
+.obsidian/icons/
+.trash/
+desktop.ini
